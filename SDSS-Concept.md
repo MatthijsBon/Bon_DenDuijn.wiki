@@ -4,5 +4,5 @@ List, describe and illustrate its main features, covering the different componen
 * Analysis
 * Visualisation
 * Decision
-* Interaction
+* User Interaction
 * Reporting
