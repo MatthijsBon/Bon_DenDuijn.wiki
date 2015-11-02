@@ -1,4 +1,4 @@
-
+Describe the rationale behind the choice of analysis methods for the given scenario.
 
 Describe in specific terms the analysis component of the SDSS:
 * spatial analysis algorithms used
