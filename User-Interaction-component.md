@@ -1,4 +1,4 @@
-This page is to describe all the features related to user interface and user workflow.
+Describe all the features related to user interface and user workflow.
 It should include:
 * Description of one Use Case for the selected scenario
 * Diagram of the user experience workflow
