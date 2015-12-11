@@ -1,6 +1,6 @@
 General Information
-
-* Project title</n>
+</n>
+* Project title
 # Spatial Decision Support System for Spatial Planning for Urban Transporters
 
 * Authors names
