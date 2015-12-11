@@ -23,6 +23,7 @@ The existing transit nodes are important, because this is the basic data needed 
 
 ### Building Polygons  
 The transport planner needs to have an idea of where to place a node and having information about the urban environment is really useful. This plugin uses building polygons which have information on how many residence units are per building.  
-Another way the building polygons are used is to determine the transit service heatmap. The plugin checks every building and finds the nodes within reach. The   
+Another way the building polygons are used is to determine the transit service heatmap. The plugin checks every building and finds the nodes within reach. The number of nodes within reach is counted and is added as an attribute to the node feature.  
 
-### Neighborhood Information
+### Neighborhood Information  
+
