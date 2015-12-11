@@ -10,13 +10,16 @@ Describe in specific terms the data component of the SDSS:
 
 
 # Introduction  
-This plugin for Qgis can provide the user with possible locations for new transport nodes. The plugin requires some data for the area you want to investigate.  
+This plugin for Qgis can provide the user with possible locations for new transport nodes. The plugin requires some data for the area you want to investigate. 
 
 # Input Data  
 The data which is required will be discussed for each data layer.  
-* Transit Nodes (point objects)
-* Building Polygons (NL: BAG Panden)
-* Neighborhood Information (NL: BAG Wijken en Buurten)
+* Transit Nodes 
+* Building Polygons
+* Neighborhood Information
 
-### Transit Nodes
+### Transit Nodes  
+The existing transit nodes are important, because this is the basic data needed for the transport planner. To determine a new location for a node, all existing nodes should be known. The layer should be loaded on beforehand, or can be inside a project file (.qgs). Project files can be opened using the 'Open Scenario'-button.
 
+### Building Polygons
+### Neighborhood Information
