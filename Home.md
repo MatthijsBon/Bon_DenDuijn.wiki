@@ -1,13 +1,13 @@
 General Information
 
-* Project title</n>
+* Project title  
 Spatial Decision Support System for Spatial Planning for Urban Transporters
 
 * Authors names
-Xander Den Duijn</n>
-Matthijs Bon</n>
+Xander Den Duijn  
+Matthijs Bon  
 
-* Scenario</n>
+* Scenario  
 Transport planning
 
-* Implementation platform</n>
+* Implementation platform  
