@@ -18,5 +18,5 @@ The data which is required will be discussed for each data layer.
 * Building Polygons (NL: BAG Panden)
 * Neighborhood Information (NL: BAG Wijken en Buurten)
 
-## Transit Nodes
+### Transit Nodes
 
