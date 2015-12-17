@@ -7,9 +7,9 @@ Describe in specific terms the analysis component of the SDSS:
 * other packages and functions used for data analysis (if any)
 
 
-VBO -> All residential building -> Points in polygon -> addresses per building
-Transit_stops -> buffer (=walking range for specific user groups)
-Raster = baselayer
+VBO -> All residential building -> Points in polygon -> addresses per building  
+Transit_stops -> buffer (=walking range for specific user groups)  
+Raster = baselayer  
 Neighborhoods -> population per built-up area
 
 
