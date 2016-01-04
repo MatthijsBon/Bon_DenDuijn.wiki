@@ -11,7 +11,7 @@ In QGIS select Plugins > Manage and install plugins... > Search for 'HARRY' > Ch
 ### 3. Use the plugin
 Open the plugin from the menu toolbar. 
 
-3.1 Input Tab  
+#### 3.1 Input Tab  
 1. Specify transit layer (Transit_stops)
 2. Specify building layer (Building_Centroids)
 3. Specify neighborhood layer (Neighborhoods)
