@@ -25,7 +25,7 @@ _Optional: show one of three layers (Buffers, Accessibility, Lack of Accessibili
 4. Add nodes
 * (Specify the type of node to be added)
 * Click anywhere on the canvas to add a node
-* Specify the attributes in the pop-up window
-_Repeat above steps for every node to be added_
+* Specify the attributes in the pop-up window  
+_Repeat above steps for every node to be added_  
 A shapefile (.shp) is created with the name specified in the the textbox. This shapefile is saved in the /sample_data/scenarios/ folder.
 5. Click the button "Recalculate accessibility" to recalculate the need for public transport with the newly added nodes.
