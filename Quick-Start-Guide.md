@@ -29,3 +29,6 @@ _Optional: show one of three layers (Buffers, Accessibility, Lack of Accessibili
 _Repeat above steps for every node to be added_  
 A shapefile (.shp) is created with the name specified in the the textbox. This shapefile is saved in the /sample_data/scenarios/ folder.
 5. Click the button "Recalculate accessibility" to recalculate the need for public transport with the newly added nodes.
+
+##### 3.3 Reporting Tab  
+
