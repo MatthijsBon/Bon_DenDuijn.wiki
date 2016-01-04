@@ -18,7 +18,7 @@ Open the plugin from the menu toolbar.
 4. Specify usergroup
 
 ##### 3.2 Data Tab  
-1. Click the button "Check need for public transport"
+1. Click the button "Check need for public transport"  
 _Optional: show one of three layers (Buffers, Accessibility, Lack of Accessibility)_
 2. Provide a name for the shapefile which will be created in the textbox
 3. Specify maximum number of nodes to be added
