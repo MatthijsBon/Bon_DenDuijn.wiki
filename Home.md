@@ -11,7 +11,7 @@ Matthijs Bon
 Transport planning
 
 * Plugin name
-Increasing accessibility to public transport for residential environments  
+\Increasing accessibility to public transport for residential environments  
 Add Public Transportation Nodes and Increase Accessibility for Residential Environments  
 
 * Implementation platform  
