@@ -10,8 +10,8 @@ Matthijs Bon
 * Scenario  
 Transport planning
 
-* Plugin name
-\Increasing accessibility to public transport for residential environments  
+* Plugin name    
+Increasing accessibility to public transport for residential environments  
 Add Public Transportation Nodes and Increase Accessibility for Residential Environments  
 
-* Implementation platform  
+* Implementation platform  jo
