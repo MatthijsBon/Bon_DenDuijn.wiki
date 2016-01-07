@@ -14,4 +14,6 @@ Transport planning
 Increasing accessibility to public transport for residential environments  
 Add Public Transportation Nodes and Increase Accessibility for Residential Environments  
 
-* Implementation platform  jo
+* Implementation platform  
+Mac OS X El Capitain
+Windows 7
