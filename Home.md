@@ -2,14 +2,8 @@
 
 **Authors:** Matthijs Bon and Xander Den Duijn 
  
+**Scenario:**Increasing accessibility to public transport for residential environments
 
-**Scenario:**  
-Transport planning
+**Implementation platform:** Mac OS X El Capitain and Windows 7
 
-* Plugin name    
-Increasing accessibility to public transport for residential environments  
-Add Public Transportation Nodes and Increase Accessibility for Residential Environments  
-
-* Implementation platform  
-Mac OS X El Capitain    
-Windows 7
+**Requirements:**
