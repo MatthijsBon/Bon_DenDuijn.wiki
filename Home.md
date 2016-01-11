@@ -1,14 +1,9 @@
-<img src="https://github.com/Matthie456/Bon_DenDuijn/blob/master/SpatialDecision/icons/icon_large.png" width="100">
-### General Information
+**HARRY: Spatial Decision Support System for the Urban Transport Planner**
 
-* Project title  
-Spatial Decision Support System for Spatial Planning for Urban Planning Transporters
+**Authors:** Matthijs Bon and Xander Den Duijn 
+ 
 
-* Authors names  
-Xander Den Duijn  
-Matthijs Bon  
-
-* Scenario  
+**Scenario:**  
 Transport planning
 
 * Plugin name    
