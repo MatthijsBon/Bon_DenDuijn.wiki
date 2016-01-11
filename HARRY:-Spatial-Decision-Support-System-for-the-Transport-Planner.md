@@ -1,4 +1,5 @@
-General Information
+<img src="https://github.com/Matthie456/Bon_DenDuijn/blob/master/SpatialDecision/icons/icon_large.png" width="100">
+### General Information
 
 * Project title  
 Spatial Decision Support System for Spatial Planning for Urban Planning Transporters
