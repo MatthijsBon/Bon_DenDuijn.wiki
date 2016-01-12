@@ -7,5 +7,3 @@
 **Implementation platform:** Mac OS X El Capitain and Windows 7
 
 The project is part of the course GEO1005, Spatial Decision Support for Planning and Crisis Management, at the TU Delft
-
-**Requirements:**
